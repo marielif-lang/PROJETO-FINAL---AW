@@ -196,3 +196,11 @@ td {
   padding: 8px;
   text-align: left;
 }
+
+img {
+  max-width: 100%;
+  width: 320px;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
