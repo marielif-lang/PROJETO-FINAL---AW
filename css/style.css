@@ -133,3 +133,66 @@ footer {
     align-items: flex-start;
   }
 }
+
+/* Menu mobile aberto por classe */
+#menu.aberto {
+  display: block;
+}
+
+/* Estados de formulário e validação */
+input,
+select,
+textarea {
+  font-family: var(--font-main);
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--borda);
+  padding: 8px;
+}
+
+input:hover,
+select:hover,
+textarea:hover {
+  border-color: var(--destaque);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--foco);
+  border-color: var(--foco);
+}
+
+input:invalid,
+select:invalid,
+textarea:invalid {
+  border-color: var(--destaque);
+}
+
+.campo-invalido {
+  border-color: var(--destaque);
+}
+
+.erro {
+  display: block;
+  color: var(--destaque);
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+#mensagem-sucesso {
+  color: var(--texto);
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid var(--borda);
+  padding: 8px;
+  text-align: left;
+}
