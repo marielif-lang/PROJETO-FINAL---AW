@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabor e Cena - Cadastro</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html">Sabor e Cena</a>
+
+    <button type="button" id="btn-menu" aria-expanded="false" aria-controls="menu">
+      Menu
+    </button>
+
+    <nav id="menu" aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="planos.html">Planos</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="cadastro.html" aria-current="page">Cadastro</a></li>
+      </ul>
+    </nav>
+
+    <button type="button" id="btn-tema">Tema escuro</button>
+  </header>
+
+  <main>
+    <section>
+      <h1>Cadastro e contato</h1>
+      <p>Preencha os campos abaixo para criar seu acesso ou enviar sua mensagem.</p>
+
+      <form id="form-cadastro" action="#" method="post" novalidate>
+        <fieldset>
+          <legend>Dados básicos</legend>
+
+          <p>
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" required minlength="3" placeholder="Seu nome">
+            <span class="erro" id="erro-nome"></span>
+          </p>
+
+          <p>
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required placeholder="voce@exemplo.com">
+            <span class="erro" id="erro-email"></span>
+          </p>
+
+          <p>
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" required placeholder="(84) 99999-9999">
+            <span class="erro" id="erro-telefone"></span>
+          </p>
+
+          <p>
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" name="senha" required minlength="6" placeholder="Mínimo 6 caracteres">
+            <span class="erro" id="erro-senha"></span>
+          </p>
+
+          <p>
+            <label for="confirmar-senha">Confirmar senha</label>
+            <input type="password" id="confirmar-senha" name="confirmar-senha" required minlength="6" placeholder="Repita a senha">
+            <span class="erro" id="erro-confirmar-senha"></span>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferências</legend>
+
+          <p>
+            <label for="plano">Plano de interesse</label>
+            <select id="plano" name="plano" required>
+              <option value="">Selecione uma opção</option>
+              <option value="basico">Básico (até 20 pessoas)</option>
+              <option value="intermediario">Intermediário (até 50 pessoas)</option>
+              <option value="completo">Completo (até 100 pessoas)</option>
+            </select>
+            <span class="erro" id="erro-plano"></span>
+          </p>
+
+          <p>
+            <label for="mensagem">Mensagem ou detalhes</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required minlength="10" placeholder="Conte sobre o seu evento"></textarea>
+            <span class="erro" id="erro-mensagem"></span>
+          </p>
+
+          <p>
+            <input type="checkbox" id="novidades" name="novidades" value="sim">
+            <label for="novidades">Quero receber novidades por e-mail</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Enviar</button>
+          <button type="reset">Limpar</button>
+        </p>
+
+        <p id="mensagem-sucesso" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Sabor e Cena - Projeto da disciplina.</p>
+    <p>
+      <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+        Documentação HTML na MDN
+      </a>
+    </p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
