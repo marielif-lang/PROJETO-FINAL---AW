@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabor e Cena - Sobre</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html">Sabor e Cena</a>
+
+    <button type="button" id="btn-menu" aria-expanded="false" aria-controls="menu">
+      Menu
+    </button>
+
+    <nav id="menu" aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="planos.html">Planos</a></li>
+        <li><a href="sobre.html" aria-current="page">Sobre</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </nav>
+
+    <button type="button" id="btn-tema">Tema escuro</button>
+  </header>
+
+  <main>
+    <section>
+      <h1>Sobre o projeto</h1>
+      <p>
+        Este site foi criado para a disciplina de Autoria Web com HTML, CSS e JavaScript
+        de forma simples e organizada.
+      </p>
+    </section>
+
+    <section>
+      <h2>Como funciona nosso trabalho</h2>
+      <ol>
+        <li>Conversamos sobre o tipo de evento e a quantidade de pessoas</li>
+        <li>Definimos o plano e os itens do cardápio</li>
+        <li>Combinamos o horário e a entrega</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Dúvidas comuns</h2>
+      <dl>
+        <dt>Posso pedir orçamento?</dt>
+        <dd>Sim, basta preencher a <a href="cadastro.html">página de cadastro e contato</a>.</dd>
+        <dt>Onde vejo os preços?</dt>
+        <dd>Na <a href="planos.html">tabela de planos e valores</a>.</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <p>Sabor e Cena - Projeto da disciplina.</p>
+    <p>
+      <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+        Documentação HTML na MDN
+      </a>
+    </p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
