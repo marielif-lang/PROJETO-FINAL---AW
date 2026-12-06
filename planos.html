@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabor e Cena - Planos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html">Sabor e Cena</a>
+
+    <button type="button" id="btn-menu" aria-expanded="false" aria-controls="menu">
+      Menu
+    </button>
+
+    <nav id="menu" aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="planos.html" aria-current="page">Planos</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </nav>
+
+    <button type="button" id="btn-tema">Tema escuro</button>
+  </header>
+
+  <main>
+    <section>
+      <h1>Planos e pacotes</h1>
+      <p>Veja as opções disponíveis para diferentes quantidades de convidados.</p>
+    </section>
+
+    <section>
+      <h2>Tabela comparativa</h2>
+      <table>
+        <caption>Comparação de planos de eventos</caption>
+        <thead>
+          <tr>
+            <th scope="col">Plano</th>
+            <th scope="col">Convidados</th>
+            <th scope="col">Itens inclusos</th>
+            <th scope="col">Valor estimado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Básico</th>
+            <td>Até 20</td>
+            <td>Salgados variados e bebidas</td>
+            <td>R$ 450,00</td>
+          </tr>
+          <tr>
+            <th scope="row">Intermediário</th>
+            <td>Até 50</td>
+            <td>Salgados, doces e montagem simples</td>
+            <td>R$ 980,00</td>
+          </tr>
+          <tr>
+            <th scope="row">Completo</th>
+            <td>Até 100</td>
+            <td>Cardápio completo, doces e entrega local</td>
+            <td>R$ 1.850,00</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Sabor e Cena - Projeto da disciplina.</p>
+    <p>
+      <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+        Documentação HTML na MDN
+      </a>
+    </p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
